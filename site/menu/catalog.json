@@ -1,0 +1,1783 @@
+{
+  "products": [
+    {
+      "id": "chitir-more-01",
+      "category": "rizo",
+      "name": "ريزو چتر فاملي",
+      "note": "عائلي",
+      "variants": [
+        {
+          "label": "",
+          "price": 17000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 1,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.425008);aspect-ratio:1029.340/722.340\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-01-0ed31742.webp\" alt=\"ريزو چتر فاملي\" style=\"position:absolute;max-width:none;width:97.150%;height:103.829%;left:1.911%;top:-1.153%;object-fit:fill\"></div></div>",
+      "nameEn": "Chitir Family Rizo",
+      "isNew": true
+    },
+    {
+      "id": "chitir-more-02",
+      "category": "rizo",
+      "name": "ريزو دجاج",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 6500,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 2,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.476426);aspect-ratio:985.470/667.470\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-02-3e0bd33d.webp\" alt=\"ريزو دجاج\" style=\"position:absolute;max-width:none;width:101.474%;height:102.477%;left:-1.092%;top:-1.313%;object-fit:fill\"></div></div>",
+      "nameEn": "Chicken Rizo"
+    },
+    {
+      "id": "chitir-more-04",
+      "category": "rizo",
+      "name": "ريزو مدخن",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 6500,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 4,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.515425);aspect-ratio:1002.590/661.590\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-04-645cef28.webp\" alt=\"ريزو مدخن\" style=\"position:absolute;max-width:none;width:99.742%;height:107.015%;left:0.777%;top:-2.298%;object-fit:fill\"></div></div>",
+      "nameEn": "Smoky Rizo"
+    },
+    {
+      "id": "chitir-more-03",
+      "category": "rizo",
+      "name": "ريزو سبايسي",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 6500,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 3,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.553878);aspect-ratio:1023.990/658.990\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-03-b3fc1fd5.webp\" alt=\"ريزو سبايسي\" style=\"position:absolute;max-width:none;width:97.657%;height:107.134%;left:0.244%;top:-2.353%;object-fit:fill\"></div></div>",
+      "nameEn": "Spicy Rizo"
+    },
+    {
+      "id": "chitir-more-37",
+      "category": "crispy",
+      "name": "ستربس عائلي — 10 قطع",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 19500,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 37,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.687837);aspect-ratio:1062.510/629.510\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-37-30adbfc8.webp\" alt=\"ستربس عائلي — 10 قطع\" style=\"position:absolute;max-width:none;width:94.117%;height:96.901%;left:2.706%;top:2.979%;object-fit:fill\"></div></div>",
+      "nameEn": "Family Strips — 10 pieces"
+    },
+    {
+      "id": "chitir-more-42",
+      "category": "crispy",
+      "name": "كنتاكي عائلي — 10 قطع",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 25000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 42,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.550539);aspect-ratio:1033.620/666.620\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-42-9050a288.webp\" alt=\"كنتاكي عائلي — 10 قطع\" style=\"position:absolute;max-width:none;width:96.747%;height:100.057%;left:-0.018%;top:1.322%;object-fit:fill\"></div></div>",
+      "nameEn": "Family Fried Chicken — 10 pieces"
+    },
+    {
+      "id": "chitir-more-36",
+      "category": "crispy",
+      "name": "ستربس — 5 قطع",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 11000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 36,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.472248);aspect-ratio:1010.080/686.080\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-36-bcc51c6c.webp\" alt=\"ستربس — 5 قطع\" style=\"position:absolute;max-width:none;width:99.002%;height:103.195%;left:0.004%;top:0.735%;object-fit:fill\"></div></div>",
+      "nameEn": "Strips — 5 pieces"
+    },
+    {
+      "id": "chitir-more-43",
+      "category": "crispy",
+      "name": "كنتاكي — 8 قطع",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 21000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 43,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.276874);aspect-ratio:1056.090/827.090\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-43-35435882.webp\" alt=\"كنتاكي — 8 قطع\" style=\"position:absolute;max-width:none;width:94.689%;height:101.198%;left:2.419%;top:-0.539%;object-fit:fill\"></div></div>",
+      "nameEn": "Fried Chicken — 8 pieces"
+    },
+    {
+      "id": "chitir-more-35",
+      "category": "crispy",
+      "name": "ستربس — 3 قطع",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 7500,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 35,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.517148);aspect-ratio:1067.860/703.860\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-35-ffd7b13c.webp\" alt=\"ستربس — 3 قطع\" style=\"position:absolute;max-width:none;width:93.645%;height:94.763%;left:3.084%;top:3.400%;object-fit:fill\"></div></div>",
+      "nameEn": "Strips — 3 pieces"
+    },
+    {
+      "id": "chitir-more-41",
+      "category": "crispy",
+      "name": "كنتاكي — 5 قطع",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 14000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 41,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.299584);aspect-ratio:1041.110/801.110\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-41-f60ed090.webp\" alt=\"كنتاكي — 5 قطع\" style=\"position:absolute;max-width:none;width:96.051%;height:101.484%;left:2.599%;top:1.005%;object-fit:fill\"></div></div>",
+      "nameEn": "Fried Chicken — 5 pieces"
+    },
+    {
+      "id": "chitir-more-40",
+      "category": "crispy",
+      "name": "كنتاكي — 3 قطع",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 9000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 40,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.714181);aspect-ratio:1056.090/616.090\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-40-a12a8032.webp\" alt=\"كنتاكي — 3 قطع\" style=\"position:absolute;max-width:none;width:94.689%;height:108.263%;left:2.135%;top:-1.210%;object-fit:fill\"></div></div>",
+      "nameEn": "Fried Chicken — 3 pieces"
+    },
+    {
+      "id": "chitir-14",
+      "category": "pizza",
+      "name": "بيتزا الفصول الأربعة",
+      "note": "",
+      "variants": [
+        {
+          "label": "وسط",
+          "price": 13000,
+          "labelEn": "Medium"
+        },
+        {
+          "label": "كبير",
+          "price": 15000,
+          "labelEn": "Large"
+        }
+      ],
+      "source_filename": "بيتزا الفصول الاربعة.JPG",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.004502);aspect-ratio:892.500/888.500\"><img loading=\"lazy\" decoding=\"async\" alt=\"بيتزا الفصول الأربعة\" src=\"assets/menu-14-333c3e1d.webp\" style=\"position:absolute;max-width:none;width:100.840%;height:101.294%;left:-0.420%;top:-0.197%;object-fit:fill\"></div></div>",
+      "nameEn": "Four Seasons Pizza"
+    },
+    {
+      "id": "chitir-22",
+      "category": "pizza",
+      "name": "بيتزا كرسبي چتر",
+      "note": "",
+      "variants": [
+        {
+          "label": "كبير",
+          "price": 16000,
+          "labelEn": "Large"
+        }
+      ],
+      "source_filename": "بيتزا كربسي جتر.JPG",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.007767);aspect-ratio:908.250/901.250\"><img loading=\"lazy\" decoding=\"async\" alt=\"بيتزا كرسبي چتر\" src=\"assets/menu-22-041a4c31.webp\" style=\"position:absolute;max-width:none;width:99.092%;height:99.861%;left:0.399%;top:-0.374%;object-fit:fill\"></div></div>",
+      "nameEn": "Chitir Crispy Pizza"
+    },
+    {
+      "id": "chitir-18",
+      "category": "pizza",
+      "name": "بيتزا جيتروس",
+      "note": "",
+      "variants": [
+        {
+          "label": "كبير",
+          "price": 12000,
+          "labelEn": "Large"
+        }
+      ],
+      "source_filename": "بيتزا جيتروس.JPG",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.009120);aspect-ratio:885.150/877.150\"><img loading=\"lazy\" decoding=\"async\" alt=\"بيتزا جيتروس\" src=\"assets/menu-18-c491ade7.webp\" style=\"position:absolute;max-width:none;width:101.678%;height:102.605%;left:-1.573%;top:-1.474%;object-fit:fill\"></div></div>",
+      "nameEn": "Cheetos Pizza"
+    },
+    {
+      "id": "chitir-17",
+      "category": "pizza",
+      "name": "بيتزا چتر چكن",
+      "note": "محشية الأطراف جبن",
+      "variants": [
+        {
+          "label": "كبير",
+          "price": 16000,
+          "labelEn": "Large"
+        }
+      ],
+      "source_filename": "بيتزا جترجكن محشية الاطراف.JPG",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.008784);aspect-ratio:918.750/910.750\"><img loading=\"lazy\" decoding=\"async\" alt=\"بيتزا چتر چكن\" src=\"assets/menu-17-bfc3ef13.webp\" style=\"position:absolute;max-width:none;width:97.959%;height:98.820%;left:0.966%;top:-1.112%;object-fit:fill\"></div></div>",
+      "nameEn": "Chitir Chicken Pizza"
+    },
+    {
+      "id": "chitir-26",
+      "category": "pizza",
+      "name": "بيتزا هوت دوغ",
+      "note": "",
+      "variants": [
+        {
+          "label": "وسط",
+          "price": 10000,
+          "labelEn": "Medium"
+        },
+        {
+          "label": "كبير",
+          "price": 12000,
+          "labelEn": "Large"
+        }
+      ],
+      "source_filename": "بيتزا هوت دوغ.JPG",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.003373);aspect-ratio:892.500/889.500\"><img loading=\"lazy\" decoding=\"async\" alt=\"بيتزا هوت دوغ\" src=\"assets/menu-26-e094c627.webp\" style=\"position:absolute;max-width:none;width:100.840%;height:101.180%;left:-0.420%;top:-0.534%;object-fit:fill\"></div></div>",
+      "nameEn": "Hot Dog Pizza"
+    },
+    {
+      "id": "chitir-19",
+      "category": "pizza",
+      "name": "بيتزا خضروات",
+      "note": "",
+      "variants": [
+        {
+          "label": "وسط",
+          "price": 9000,
+          "labelEn": "Medium"
+        },
+        {
+          "label": "كبير",
+          "price": 11000,
+          "labelEn": "Large"
+        }
+      ],
+      "source_filename": "بيتزا خضروات.JPG",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.009985);aspect-ratio:910.350/901.350\"><img loading=\"lazy\" decoding=\"async\" alt=\"بيتزا خضروات\" src=\"assets/menu-19-1b0296a4.webp\" style=\"position:absolute;max-width:none;width:98.863%;height:99.850%;left:0.733%;top:0.297%;object-fit:fill\"></div></div>",
+      "nameEn": "Vegetable Pizza"
+    },
+    {
+      "id": "chitir-24",
+      "category": "pizza",
+      "name": "بيتزا لحم مدخن",
+      "note": "",
+      "variants": [
+        {
+          "label": "وسط",
+          "price": 13000,
+          "labelEn": "Medium"
+        },
+        {
+          "label": "كبير",
+          "price": 15000,
+          "labelEn": "Large"
+        }
+      ],
+      "source_filename": "بيتزا لحم مدخن.JPG",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.001080);aspect-ratio:927.150/926.150\"><img loading=\"lazy\" decoding=\"async\" alt=\"بيتزا لحم مدخن\" src=\"assets/menu-24-2caa1f5e.webp\" style=\"position:absolute;max-width:none;width:97.072%;height:97.176%;left:1.518%;top:1.520%;object-fit:fill\"></div></div>",
+      "nameEn": "Smoked Beef Pizza"
+    },
+    {
+      "id": "chitir-21",
+      "category": "pizza",
+      "name": "بيتزا شاورما لحم",
+      "note": "",
+      "variants": [
+        {
+          "label": "وسط",
+          "price": 13000,
+          "labelEn": "Medium"
+        },
+        {
+          "label": "كبير",
+          "price": 15000,
+          "labelEn": "Large"
+        }
+      ],
+      "source_filename": "بيتزا شاورما لحم.png",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.028271);aspect-ratio:909.300/884.300\"><img loading=\"lazy\" decoding=\"async\" alt=\"بيتزا شاورما لحم\" src=\"assets/menu-21-e7905352.webp\" style=\"position:absolute;max-width:none;width:98.977%;height:101.775%;left:0.511%;top:0.187%;object-fit:fill\"></div></div>",
+      "nameEn": "Beef Shawarma Pizza"
+    },
+    {
+      "id": "chitir-20",
+      "category": "pizza",
+      "name": "بيتزا شاورما دجاج",
+      "note": "",
+      "variants": [
+        {
+          "label": "وسط",
+          "price": 11000,
+          "labelEn": "Medium"
+        },
+        {
+          "label": "كبير",
+          "price": 13000,
+          "labelEn": "Large"
+        }
+      ],
+      "source_filename": "بيتزا شاورما دجاج.png",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.013452);aspect-ratio:904.050/892.050\"><img loading=\"lazy\" decoding=\"async\" alt=\"بيتزا شاورما دجاج\" src=\"assets/menu-20-a7219d2f.webp\" style=\"position:absolute;max-width:none;width:99.552%;height:100.891%;left:0.058%;top:-0.277%;object-fit:fill\"></div></div>",
+      "nameEn": "Chicken Shawarma Pizza"
+    },
+    {
+      "id": "chitir-23",
+      "category": "pizza",
+      "name": "بيتزا لحم متبل",
+      "note": "",
+      "variants": [
+        {
+          "label": "وسط",
+          "price": 13000,
+          "labelEn": "Medium"
+        },
+        {
+          "label": "كبير",
+          "price": 15000,
+          "labelEn": "Large"
+        }
+      ],
+      "source_filename": "بيتزا لحم متبل.JPG",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.009023);aspect-ratio:894.600/886.600\"><img loading=\"lazy\" decoding=\"async\" alt=\"بيتزا لحم متبل\" src=\"assets/menu-23-58470c97.webp\" style=\"position:absolute;max-width:none;width:100.604%;height:101.511%;left:-0.190%;top:-0.868%;object-fit:fill\"></div></div>",
+      "nameEn": "Seasoned Beef Pizza"
+    },
+    {
+      "id": "chitir-25",
+      "category": "pizza",
+      "name": "بيتزا مارغريتا",
+      "note": "",
+      "variants": [
+        {
+          "label": "وسط",
+          "price": 9000,
+          "labelEn": "Medium"
+        },
+        {
+          "label": "كبير",
+          "price": 11000,
+          "labelEn": "Large"
+        }
+      ],
+      "source_filename": "بيتزا مارغريتا.JPG",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.016149);aspect-ratio:880.950/866.950\"><img loading=\"lazy\" decoding=\"async\" alt=\"بيتزا مارغريتا\" src=\"assets/menu-25-82052b10.webp\" style=\"position:absolute;max-width:none;width:102.162%;height:103.812%;left:-1.138%;top:-1.387%;object-fit:fill\"></div></div>",
+      "nameEn": "Margherita Pizza"
+    },
+    {
+      "id": "chitir-16",
+      "category": "pizza",
+      "name": "بيتزا بيرفكتو",
+      "note": "",
+      "variants": [
+        {
+          "label": "وسط",
+          "price": 11000,
+          "labelEn": "Medium"
+        },
+        {
+          "label": "كبير",
+          "price": 13000,
+          "labelEn": "Large"
+        }
+      ],
+      "source_filename": "بيتزا بيرفكتو.JPG",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.017238);aspect-ratio:885.150/870.150\"><img loading=\"lazy\" decoding=\"async\" alt=\"بيتزا بيرفكتو\" src=\"assets/menu-16-61410355.webp\" style=\"position:absolute;max-width:none;width:101.678%;height:103.430%;left:-0.669%;top:-1.141%;object-fit:fill\"></div></div>",
+      "nameEn": "Perfecto Pizza"
+    },
+    {
+      "id": "chitir-15",
+      "category": "pizza",
+      "name": "بيتزا ببروني",
+      "note": "",
+      "variants": [
+        {
+          "label": "وسط",
+          "price": 11000,
+          "labelEn": "Medium"
+        },
+        {
+          "label": "كبير",
+          "price": 13000,
+          "labelEn": "Large"
+        }
+      ],
+      "source_filename": "بيتزا ببروني.JPG",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.007812);aspect-ratio:903.000/896.000\"><img loading=\"lazy\" decoding=\"async\" alt=\"بيتزا ببروني\" src=\"assets/menu-15-a30a8203.webp\" style=\"position:absolute;max-width:none;width:99.668%;height:100.446%;left:0.277%;top:-0.614%;object-fit:fill\"></div></div>",
+      "nameEn": "Pepperoni Pizza"
+    },
+    {
+      "id": "chitir-11",
+      "category": "burgers",
+      "name": "كلاسك بركر",
+      "note": "لحم عراقي 100%",
+      "variants": [
+        {
+          "label": "السندويش",
+          "price": 5500,
+          "labelEn": "Sandwich"
+        },
+        {
+          "label": "وجبة",
+          "price": 7500,
+          "labelEn": "Meal"
+        }
+      ],
+      "source_filename": "كلاسك برجر.png",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.253487);aspect-ratio:885.150/706.150\"><img loading=\"lazy\" decoding=\"async\" alt=\"كلاسك بركر\" src=\"assets/menu-11-dcfd2edb.webp\" style=\"position:absolute;max-width:none;width:101.678%;height:101.253%;left:-1.234%;top:-1.547%;object-fit:fill\"></div></div>",
+      "nameEn": "Classic Burger",
+      "mealUpgrade": true
+    },
+    {
+      "id": "chitir-07",
+      "category": "burgers",
+      "name": "بك يامي بركر",
+      "note": "لحم عراقي 100% · 200 غرام",
+      "variants": [
+        {
+          "label": "السندويش",
+          "price": 9000,
+          "labelEn": "Sandwich"
+        },
+        {
+          "label": "وجبة",
+          "price": 11000,
+          "labelEn": "Meal"
+        }
+      ],
+      "source_filename": "بك يامي برغر.png",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.309703);aspect-ratio:921.900/703.900\"><img loading=\"lazy\" decoding=\"async\" alt=\"بك يامي بركر\" src=\"assets/menu-07-9caa7ca4.webp\" style=\"position:absolute;max-width:none;width:97.624%;height:100.440%;left:0.754%;top:-1.996%;object-fit:fill\"></div></div>",
+      "nameEn": "Big Yummy Burger",
+      "mealUpgrade": true
+    },
+    {
+      "id": "chitir-04",
+      "category": "burgers",
+      "name": "بركر دجاج",
+      "note": "",
+      "variants": [
+        {
+          "label": "السندويش",
+          "price": 5000,
+          "labelEn": "Sandwich"
+        },
+        {
+          "label": "وجبة",
+          "price": 7000,
+          "labelEn": "Meal"
+        }
+      ],
+      "source_filename": "برجر دجاج.png",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.230331);aspect-ratio:918.750/746.750\"><img loading=\"lazy\" decoding=\"async\" alt=\"بركر دجاج\" src=\"assets/menu-04-450b46d9.webp\" style=\"position:absolute;max-width:none;width:97.959%;height:96.820%;left:0.857%;top:1.724%;object-fit:fill\"></div></div>",
+      "nameEn": "Chicken Burger",
+      "mealUpgrade": true
+    },
+    {
+      "id": "chitir-12",
+      "category": "burgers",
+      "name": "سويس مشروم بركر",
+      "note": "لحم عراقي 100%",
+      "variants": [
+        {
+          "label": "السندويش",
+          "price": 6000,
+          "labelEn": "Sandwich"
+        },
+        {
+          "label": "وجبة",
+          "price": 8000,
+          "labelEn": "Meal"
+        }
+      ],
+      "source_filename": "مشروم برجر.png",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.136584);aspect-ratio:890.400/783.400\"><img loading=\"lazy\" decoding=\"async\" alt=\"سويس مشروم بركر\" src=\"assets/menu-12-800b855a.webp\" style=\"position:absolute;max-width:none;width:101.078%;height:98.290%;left:-0.539%;top:1.302%;object-fit:fill\"></div></div>",
+      "nameEn": "Swiss Mushroom Burger",
+      "mealUpgrade": true
+    },
+    {
+      "id": "chitir-06",
+      "category": "burgers",
+      "name": "بركر دونر لحم",
+      "note": "لحم عراقي 100%",
+      "variants": [
+        {
+          "label": "السندويش",
+          "price": 7500,
+          "labelEn": "Sandwich"
+        },
+        {
+          "label": "وجبة",
+          "price": 9500,
+          "labelEn": "Meal"
+        }
+      ],
+      "source_filename": "برجر دونر لحم.png",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.074396);aspect-ratio:938.700/873.700\"><img loading=\"lazy\" decoding=\"async\" alt=\"بركر دونر لحم\" src=\"assets/menu-06-3b902adb.webp\" style=\"position:absolute;max-width:none;width:95.877%;height:103.010%;left:1.742%;top:-4.653%;object-fit:fill\"></div></div>",
+      "nameEn": "Beef Doner Burger",
+      "mealUpgrade": true
+    },
+    {
+      "id": "chitir-05",
+      "category": "burgers",
+      "name": "بركر دونر دجاج",
+      "note": "",
+      "variants": [
+        {
+          "label": "السندويش",
+          "price": 6000,
+          "labelEn": "Sandwich"
+        },
+        {
+          "label": "وجبة",
+          "price": 8000,
+          "labelEn": "Meal"
+        }
+      ],
+      "source_filename": "برجر دونر دجاج.png",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.204584);aspect-ratio:930.300/772.300\"><img loading=\"lazy\" decoding=\"async\" alt=\"بركر دونر دجاج\" src=\"assets/menu-05-6caf033a.webp\" style=\"position:absolute;max-width:none;width:96.743%;height:98.666%;left:1.521%;top:-0.757%;object-fit:fill\"></div></div>",
+      "nameEn": "Chicken Doner Burger",
+      "mealUpgrade": true
+    },
+    {
+      "id": "chitir-10",
+      "category": "burgers",
+      "name": "دبل چيزي بركر",
+      "note": "لحم عراقي 100%",
+      "variants": [
+        {
+          "label": "السندويش",
+          "price": 10000,
+          "labelEn": "Sandwich"
+        },
+        {
+          "label": "وجبة",
+          "price": 12000,
+          "labelEn": "Meal"
+        }
+      ],
+      "source_filename": "دبل جيزي بركر.png",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.248447);aspect-ratio:914.550/732.550\"><img loading=\"lazy\" decoding=\"async\" alt=\"دبل چيزي بركر\" src=\"assets/menu-10-dd601dab.webp\" style=\"position:absolute;max-width:none;width:98.409%;height:107.433%;left:0.413%;top:-3.170%;object-fit:fill\"></div></div>",
+      "nameEn": "Double Cheesy Burger",
+      "mealUpgrade": true
+    },
+    {
+      "id": "chitir-13",
+      "category": "burgers",
+      "name": "مكسيكو بركر",
+      "note": "لحم عراقي 100%",
+      "variants": [
+        {
+          "label": "السندويش",
+          "price": 6500,
+          "labelEn": "Sandwich"
+        },
+        {
+          "label": "وجبة",
+          "price": 8500,
+          "labelEn": "Meal"
+        }
+      ],
+      "source_filename": "مكسيكو برجر.png",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.084507);aspect-ratio:924.000/852.000\"><img loading=\"lazy\" decoding=\"async\" alt=\"مكسيكو بركر\" src=\"assets/menu-13-eb9c2b09.webp\" style=\"position:absolute;max-width:none;width:97.403%;height:96.948%;left:0.649%;top:1.056%;object-fit:fill\"></div></div>",
+      "nameEn": "Mexico Burger",
+      "mealUpgrade": true
+    },
+    {
+      "id": "chitir-09",
+      "category": "burgers",
+      "name": "چيزي بركر",
+      "note": "لحم عراقي 100%",
+      "variants": [
+        {
+          "label": "السندويش",
+          "price": 6000,
+          "labelEn": "Sandwich"
+        },
+        {
+          "label": "وجبة",
+          "price": 8000,
+          "labelEn": "Meal"
+        }
+      ],
+      "source_filename": "جيزي بركر.png",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.083377);aspect-ratio:935.550/863.550\"><img loading=\"lazy\" decoding=\"async\" alt=\"چيزي بركر\" src=\"assets/menu-09-acd63f86.webp\" style=\"position:absolute;max-width:none;width:96.200%;height:104.221%;left:1.633%;top:-3.442%;object-fit:fill\"></div></div>",
+      "nameEn": "Cheesy Burger",
+      "mealUpgrade": true
+    },
+    {
+      "id": "chitir-08",
+      "category": "burgers",
+      "name": "چتر چكن زنجر",
+      "note": "",
+      "variants": [
+        {
+          "label": "السندويش",
+          "price": 6000,
+          "labelEn": "Sandwich"
+        },
+        {
+          "label": "وجبة",
+          "price": 8000,
+          "labelEn": "Meal"
+        }
+      ],
+      "source_filename": "جترجكن بركر  دجاج.png",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.131304);aspect-ratio:921.900/814.900\"><img loading=\"lazy\" decoding=\"async\" alt=\"چتر چكن زنجر\" src=\"assets/menu-08-6ff293f4.webp\" style=\"position:absolute;max-width:none;width:97.624%;height:110.443%;left:1.188%;top:-5.774%;object-fit:fill\"></div></div>",
+      "nameEn": "Chitir Chicken Zinger",
+      "mealUpgrade": true
+    },
+    {
+      "id": "chitir-more-16",
+      "category": "wraps",
+      "name": "صاج شاورما لحم",
+      "note": "",
+      "variants": [
+        {
+          "label": "ساندويش",
+          "labelEn": "Sandwich",
+          "price": 6000
+        },
+        {
+          "label": "وجبة",
+          "labelEn": "Meal",
+          "price": 8000
+        }
+      ],
+      "source_n": 16,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:71.710%;max-width:calc(100cqh * 0.717100);aspect-ratio:709.750/989.750\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-16-090693d7.webp\" alt=\"صاج شاورما لحم\" style=\"position:absolute;max-width:none;width:112.716%;height:101.036%;left:-8.401%;top:0.341%;object-fit:fill\"></div></div>",
+      "nameEn": "Beef Shawarma Wrap",
+      "mealUpgrade": true
+    },
+    {
+      "id": "chitir-more-15",
+      "category": "wraps",
+      "name": "صاج شاورما دجاج",
+      "note": "",
+      "variants": [
+        {
+          "label": "ساندويش",
+          "labelEn": "Sandwich",
+          "price": 4000
+        },
+        {
+          "label": "وجبة",
+          "labelEn": "Meal",
+          "price": 6000
+        }
+      ],
+      "source_n": 15,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.311476);aspect-ratio:972.630/741.630\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-15-992bc0b4.webp\" alt=\"صاج شاورما دجاج\" style=\"position:absolute;max-width:none;width:102.814%;height:107.466%;left:-1.047%;top:-4.879%;object-fit:fill\"></div></div>",
+      "nameEn": "Chicken Shawarma Wrap",
+      "mealUpgrade": true
+    },
+    {
+      "id": "chitir-more-14",
+      "category": "wraps",
+      "name": "صاج إيطالي لحم",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 9000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 14,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.406498);aspect-ratio:1006.870/715.870\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-14-f2629c7a.webp\" alt=\"صاج إيطالي لحم\" style=\"position:absolute;max-width:none;width:99.318%;height:111.752%;left:-0.106%;top:-4.200%;object-fit:fill\"></div></div>",
+      "nameEn": "Italian Beef Wrap",
+      "mealIncluded": true
+    },
+    {
+      "id": "chitir-more-13",
+      "category": "wraps",
+      "name": "صاج إيطالي دجاج",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 7500,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 13,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.635212);aspect-ratio:1052.880/643.880\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-13-229a96e1.webp\" alt=\"صاج إيطالي دجاج\" style=\"position:absolute;max-width:none;width:94.978%;height:124.247%;left:2.131%;top:-9.561%;object-fit:fill\"></div></div>",
+      "nameEn": "Italian Chicken Wrap",
+      "mealIncluded": true
+    },
+    {
+      "id": "chitir-more-12",
+      "category": "wraps",
+      "name": "تويستر",
+      "note": "",
+      "variants": [
+        {
+          "label": "ساندويش",
+          "labelEn": "Sandwich",
+          "price": 5500
+        },
+        {
+          "label": "وجبة",
+          "labelEn": "Meal",
+          "price": 7500
+        }
+      ],
+      "source_n": 12,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:73.372%;max-width:calc(100cqh * 0.733717);aspect-ratio:708.140/965.140\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-12-608b284f.webp\" alt=\"تويستر\" style=\"position:absolute;max-width:none;width:117.632%;height:103.612%;left:-11.217%;top:-0.355%;object-fit:fill\"></div></div>",
+      "nameEn": "Twister",
+      "mealUpgrade": true
+    },
+    {
+      "id": "chitir-more-11",
+      "category": "wraps",
+      "name": "تويستر مدخن",
+      "note": "",
+      "variants": [
+        {
+          "label": "ساندويش",
+          "labelEn": "Sandwich",
+          "price": 6000
+        },
+        {
+          "label": "وجبة",
+          "labelEn": "Meal",
+          "price": 8000
+        }
+      ],
+      "source_n": 11,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.956230);aspect-ratio:1045.390/534.390\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-11-e73fc495.webp\" alt=\"تويستر مدخن\" style=\"position:absolute;max-width:none;width:95.658%;height:124.628%;left:2.314%;top:-12.127%;object-fit:fill\"></div></div>",
+      "nameEn": "Smoky Twister",
+      "mealUpgrade": true
+    },
+    {
+      "id": "chitir-more-08",
+      "category": "sandwiches",
+      "name": "فلادلفيا لحم",
+      "note": "",
+      "variants": [
+        {
+          "label": "ساندويش",
+          "labelEn": "Sandwich",
+          "price": 8000
+        },
+        {
+          "label": "وجبة",
+          "labelEn": "Meal",
+          "price": 10000
+        }
+      ],
+      "source_n": 8,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100%;max-width:calc(100cqh * 2.502628);aspect-ratio:1047.6/418.6\"><img src=\"assets/more-08-dc6e7312.webp\" loading=\"lazy\" decoding=\"async\" alt=\"فلادلفيا لحم\" style=\"position:absolute;max-width:none;width:95.45628102329134%;height:192.54658385093168%;left:1.603665521191295%;top:-44.003822264691834%;object-fit:fill\"></div></div>",
+      "nameEn": "Beef Philadelphia",
+      "mealUpgrade": true,
+      "isNew": true
+    },
+    {
+      "id": "chitir-more-07",
+      "category": "sandwiches",
+      "name": "فلر",
+      "note": "",
+      "variants": [
+        {
+          "label": "ساندويش",
+          "labelEn": "Sandwich",
+          "price": 6000
+        },
+        {
+          "label": "وجبة",
+          "labelEn": "Meal",
+          "price": 8000
+        }
+      ],
+      "source_n": 7,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 2.361456);aspect-ratio:1038.970/439.970\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-07-f2d865f8.webp\" alt=\"فلر\" style=\"position:absolute;max-width:none;width:96.249%;height:118.417%;left:1.731%;top:-7.277%;object-fit:fill\"></div></div>",
+      "nameEn": "Filler",
+      "mealUpgrade": true,
+      "isNew": true
+    },
+    {
+      "id": "chitir-more-05",
+      "category": "sandwiches",
+      "name": "فاهيتا دجاج",
+      "note": "",
+      "variants": [
+        {
+          "label": "ساندويش",
+          "labelEn": "Sandwich",
+          "price": 6000
+        },
+        {
+          "label": "وجبة",
+          "labelEn": "Meal",
+          "price": 8000
+        }
+      ],
+      "source_n": 5,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 2.932645);aspect-ratio:1019.710/347.710\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-05-11ec86e5.webp\" alt=\"فاهيتا دجاج\" style=\"position:absolute;max-width:none;width:98.067%;height:124.241%;left:0.133%;top:-12.265%;object-fit:fill\"></div></div>",
+      "nameEn": "Chicken Fajita",
+      "mealUpgrade": true
+    },
+    {
+      "id": "chitir-more-06",
+      "category": "sandwiches",
+      "name": "سوبريم دجاج",
+      "note": "",
+      "variants": [
+        {
+          "label": "ساندويش",
+          "labelEn": "Sandwich",
+          "price": 7000
+        },
+        {
+          "label": "وجبة",
+          "labelEn": "Meal",
+          "price": 9000
+        }
+      ],
+      "source_n": 6,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 2.671664);aspect-ratio:1006.870/376.870\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-06-2b9ffa63.webp\" alt=\"سوبريم دجاج\" style=\"position:absolute;max-width:none;width:99.318%;height:132.672%;left:0.192%;top:-14.346%;object-fit:fill\"></div></div>",
+      "nameEn": "Chicken Supreme",
+      "mealUpgrade": true
+    },
+    {
+      "id": "chitir-kumpir-beef",
+      "category": "specials",
+      "name": "كومبير لحم",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "labelEn": "",
+          "price": 8000
+        }
+      ],
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><img src=\"assets/kumpir-beef-new.webp\" loading=\"lazy\" decoding=\"async\" alt=\"كومبير لحم\" style=\"width:100%;height:100%;object-fit:contain\"></div>",
+      "nameEn": "Beef Kumpir",
+      "isNew": true
+    },
+    {
+      "id": "chitir-kumpir-chicken",
+      "category": "specials",
+      "name": "كومبير دجاج",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "labelEn": "",
+          "price": 7000
+        }
+      ],
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><img src=\"assets/kumpir-chicken-new.webp\" loading=\"lazy\" decoding=\"async\" alt=\"كومبير دجاج\" style=\"width:100%;height:100%;object-fit:contain\"></div>",
+      "nameEn": "Chicken Kumpir",
+      "isNew": true
+    },
+    {
+      "id": "chitir-kumpir",
+      "category": "specials",
+      "name": "كومبير مقبلات",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "labelEn": "",
+          "price": 6000
+        }
+      ],
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><img src=\"assets/kumpir-appetizers-new.webp\" loading=\"lazy\" decoding=\"async\" alt=\"كومبير مقبلات\" style=\"width:100%;height:100%;object-fit:contain\"></div>",
+      "nameEn": "Appetizers Kumpir",
+      "isNew": true
+    },
+    {
+      "id": "chitir-more-18",
+      "category": "specials",
+      "name": "لغم بركر لحم",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 13000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 18,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 2.265904);aspect-ratio:1061.440/468.440\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-18-f15ad714.webp\" alt=\"لغم بركر لحم\" style=\"position:absolute;max-width:none;width:94.212%;height:94.783%;left:2.894%;top:-1.127%;object-fit:fill\"></div></div>",
+      "nameEn": "Beef Bomb Burger"
+    },
+    {
+      "id": "chitir-more-17",
+      "category": "specials",
+      "name": "لغم بركر دجاج",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 12000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 17,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.376780);aspect-ratio:924.480/671.480\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-17-97ff073c.webp\" alt=\"لغم بركر دجاج\" style=\"position:absolute;max-width:none;width:108.169%;height:99.333%;left:-3.544%;top:-2.496%;object-fit:fill\"></div></div>",
+      "nameEn": "Chicken Bomb Burger"
+    },
+    {
+      "id": "chitir-more-09",
+      "category": "specials",
+      "name": "أجنحة دجاج مشوية",
+      "note": "BBQ",
+      "variants": [
+        {
+          "label": "",
+          "price": 8000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 9,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.711363);aspect-ratio:736.160/430.160\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-09-b8ee2cf5.webp\" alt=\"أجنحة دجاج مشوية\" style=\"position:absolute;max-width:none;width:119.539%;height:130.417%;left:-11.400%;top:-19.741%;object-fit:fill\"></div></div>",
+      "nameEn": "BBQ Chicken Wings"
+    },
+    {
+      "id": "chitir-more-10",
+      "category": "specials",
+      "name": "إسكندر دونر",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 7500,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 10,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.347797);aspect-ratio:1034.690/767.690\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-10-7af37b8d.webp\" alt=\"إسكندر دونر\" style=\"position:absolute;max-width:none;width:96.647%;height:97.696%;left:1.725%;top:1.022%;object-fit:fill\"></div></div>",
+      "nameEn": "Iskender Doner"
+    },
+    {
+      "id": "chitir-27",
+      "category": "pasta",
+      "name": "فراندا باستا",
+      "note": "",
+      "variants": [
+        {
+          "label": "دجاج",
+          "price": 7000,
+          "labelEn": "Chicken"
+        },
+        {
+          "label": "لحم",
+          "price": 8000,
+          "labelEn": "Beef"
+        }
+      ],
+      "source_filename": "فراندا باستا.JPG",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.546318);aspect-ratio:911.400/589.400\"><img loading=\"lazy\" decoding=\"async\" alt=\"فراندا باستا\" src=\"assets/menu-27-97994e9b.webp\" style=\"position:absolute;max-width:none;width:98.749%;height:101.798%;left:-0.582%;top:-3.784%;object-fit:fill\"></div></div>",
+      "nameEn": "Franda Pasta"
+    },
+    {
+      "id": "chitir-more-27",
+      "category": "fries",
+      "name": "جيتروس فرايز",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 6000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 27,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.514801);aspect-ratio:859.210/567.210\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-27-469708af.webp\" alt=\"جيتروس فرايز\" style=\"position:absolute;max-width:none;width:116.386%;height:116.183%;left:0.129%;top:-7.562%;object-fit:fill\"></div></div>",
+      "nameEn": "Cheetos Fries"
+    },
+    {
+      "id": "chitir-more-31",
+      "category": "fries",
+      "name": "كورن سويت فرايز",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 3500,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 31,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.573419);aspect-ratio:894.520/568.520\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-31-2270e64e.webp\" alt=\"كورن سويت فرايز\" style=\"position:absolute;max-width:none;width:111.792%;height:112.221%;left:-1.089%;top:-4.176%;object-fit:fill\"></div></div>",
+      "nameEn": "Sweet Corn Fries"
+    },
+    {
+      "id": "chitir-more-69",
+      "category": "fries",
+      "name": "فنكر بالجبن",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 4000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 69,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.700640);aspect-ratio:985.470/579.470\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-69-18e01190.webp\" alt=\"فنكر بالجبن\" style=\"position:absolute;max-width:none;width:101.474%;height:115.105%;left:-0.788%;top:-9.106%;object-fit:fill\"></div></div>",
+      "nameEn": "Cheese Fingers"
+    },
+    {
+      "id": "chitir-more-32",
+      "category": "fries",
+      "name": "كيرلي فرايز",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 4000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 32,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.658915);aspect-ratio:898.800/541.800\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-32-e9be0c11.webp\" alt=\"كيرلي فرايز\" style=\"position:absolute;max-width:none;width:111.259%;height:108.712%;left:-5.185%;top:-1.218%;object-fit:fill\"></div></div>",
+      "nameEn": "Curly Fries"
+    },
+    {
+      "id": "chitir-more-30",
+      "category": "fries",
+      "name": "كرسكت فرايز",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 4000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 30,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.584361);aspect-ratio:959.790/605.790\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-30-8e755b10.webp\" alt=\"كرسكت فرايز\" style=\"position:absolute;max-width:none;width:104.189%;height:114.891%;left:-3.085%;top:-3.897%;object-fit:fill\"></div></div>",
+      "nameEn": "Criscut Fries"
+    },
+    {
+      "id": "chitir-more-25",
+      "category": "fries",
+      "name": "بوب كورن دجاج",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 3000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 25,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.713190);aspect-ratio:960.860/560.860\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-25-66f0f060.webp\" alt=\"بوب كورن دجاج\" style=\"position:absolute;max-width:none;width:104.073%;height:118.925%;left:-2.453%;top:-6.164%;object-fit:fill\"></div></div>",
+      "nameEn": "Popcorn Chicken"
+    },
+    {
+      "id": "chitir-more-26",
+      "category": "fries",
+      "name": "چتر فرايز",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 5500,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 26,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.579719);aspect-ratio:991.890/627.890\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-26-88e4ca1c.webp\" alt=\"چتر فرايز\" style=\"position:absolute;max-width:none;width:100.818%;height:111.962%;left:-0.762%;top:-5.981%;object-fit:fill\"></div></div>",
+      "nameEn": "Chitir Fries"
+    },
+    {
+      "id": "chitir-more-33",
+      "category": "fries",
+      "name": "ودجز فرايز",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 4000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 33,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.359948);aspect-ratio:974.770/716.770\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-33-80e3aaef.webp\" alt=\"ودجز فرايز\" style=\"position:absolute;max-width:none;width:102.588%;height:108.822%;left:-2.064%;top:-1.411%;object-fit:fill\"></div></div>",
+      "nameEn": "Potato Wedges"
+    },
+    {
+      "id": "chitir-more-28",
+      "category": "fries",
+      "name": "حلقات بصل",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 3000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 28,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.921887);aspect-ratio:1009.010/525.010\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-28-049aee57.webp\" alt=\"حلقات بصل\" style=\"position:absolute;max-width:none;width:99.107%;height:127.045%;left:0.000%;top:-9.523%;object-fit:fill\"></div></div>",
+      "nameEn": "Onion Rings"
+    },
+    {
+      "id": "chitir-more-29",
+      "category": "fries",
+      "name": "فرايز",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 2000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 29,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:72.850%;max-width:calc(100cqh * 0.728502);aspect-ratio:697.650/957.650\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-29-cbcebd76.webp\" alt=\"فرايز\" style=\"position:absolute;max-width:none;width:107.504%;height:104.422%;left:-4.684%;top:-1.950%;object-fit:fill\"></div></div>",
+      "nameEn": "Fries"
+    },
+    {
+      "id": "chitir-more-67",
+      "category": "kids",
+      "name": "مني ستربس أطفال",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 6000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 67,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.424406);aspect-ratio:1006.870/706.870\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-67-1808aca6.webp\" alt=\"مني ستربس أطفال\" style=\"position:absolute;max-width:none;width:99.318%;height:94.360%;left:1.086%;top:3.245%;object-fit:fill\"></div></div>",
+      "nameEn": "Kids Mini Strips"
+    },
+    {
+      "id": "chitir-more-68",
+      "category": "kids",
+      "name": "مني كنتاكي أطفال",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 6000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 68,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.534736);aspect-ratio:1038.970/676.970\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-68-b14a9dac.webp\" alt=\"مني كنتاكي أطفال\" style=\"position:absolute;max-width:none;width:96.249%;height:98.527%;left:1.731%;top:1.032%;object-fit:fill\"></div></div>",
+      "nameEn": "Kids Mini Fried Chicken"
+    },
+    {
+      "id": "chitir-more-66",
+      "category": "kids",
+      "name": "وجبة أطفال ساندويش",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 6000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 66,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.607009);aspect-ratio:1027.200/639.200\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-66-eeb1534f.webp\" alt=\"وجبة أطفال ساندويش\" style=\"position:absolute;max-width:none;width:97.352%;height:104.349%;left:0.935%;top:-0.375%;object-fit:fill\"></div></div>",
+      "nameEn": "Kids Sandwich Meal"
+    },
+    {
+      "id": "chitir-03",
+      "category": "appetizers",
+      "name": "المقبلات",
+      "note": "",
+      "variants": [
+        {
+          "label": "صغير",
+          "price": 2500,
+          "labelEn": "Small"
+        },
+        {
+          "label": "وسط",
+          "price": 4000,
+          "labelEn": "Medium"
+        },
+        {
+          "label": "كبير",
+          "price": 6000,
+          "labelEn": "Large"
+        }
+      ],
+      "source_filename": "مقبلات.png",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.907141);aspect-ratio:933.450/489.450\"><img loading=\"lazy\" decoding=\"async\" alt=\"المقبلات\" src=\"assets/menu-03-e04916b3.webp\" style=\"position:absolute;max-width:none;width:96.417%;height:91.940%;left:1.952%;top:3.519%;object-fit:fill\"></div></div>",
+      "nameEn": "Appetizers"
+    },
+    {
+      "id": "chitir-02",
+      "category": "appetizers",
+      "name": "سلطة سيزر",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 6000,
+          "labelEn": ""
+        }
+      ],
+      "source_filename": "سلطة سيزر.png",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.298507);aspect-ratio:943.950/726.950\"><img loading=\"lazy\" decoding=\"async\" alt=\"سلطة سيزر\" src=\"assets/menu-02-7e626c22.webp\" style=\"position:absolute;max-width:none;width:95.344%;height:99.044%;left:2.275%;top:-0.210%;object-fit:fill\"></div></div>",
+      "nameEn": "Caesar Salad"
+    },
+    {
+      "id": "chitir-01",
+      "category": "appetizers",
+      "name": "چكن بيست أوف",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 6500,
+          "labelEn": ""
+        }
+      ],
+      "source_filename": "جكن بيست اوف.png",
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.262612);aspect-ratio:913.500/723.500\"><img loading=\"lazy\" decoding=\"async\" alt=\"چكن بيست أوف\" src=\"assets/menu-01-5b978467.webp\" style=\"position:absolute;max-width:none;width:98.522%;height:99.516%;left:1.067%;top:1.071%;object-fit:fill\"></div></div>",
+      "nameEn": "Chicken Best Of"
+    },
+    {
+      "id": "chitir-more-23",
+      "category": "sauces",
+      "name": "كورن سويت",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 1000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 23,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.209511);aspect-ratio:992.960/820.960\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-23-3ea33a0d.webp\" alt=\"كورن سويت\" style=\"position:absolute;max-width:none;width:100.709%;height:121.809%;left:0.250%;top:-12.731%;object-fit:fill\"></div></div>",
+      "nameEn": "Sweet Corn Sauce",
+      "isNew": true
+    },
+    {
+      "id": "chitir-more-24",
+      "category": "sauces",
+      "name": "كولسلو",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 500,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 24,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.094579);aspect-ratio:1006.870/919.870\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-24-68c3aaec.webp\" alt=\"كولسلو\" style=\"position:absolute;max-width:none;width:99.318%;height:99.036%;left:0.391%;top:1.515%;object-fit:fill\"></div></div>",
+      "nameEn": "Coleslaw"
+    },
+    {
+      "id": "chitir-more-20",
+      "category": "sauces",
+      "name": "ثومية",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 500,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 20,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.243744);aspect-ratio:1015.430/816.430\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-20-34915afd.webp\" alt=\"ثومية\" style=\"position:absolute;max-width:none;width:98.480%;height:111.706%;left:0.415%;top:-6.465%;object-fit:fill\"></div></div>",
+      "nameEn": "Garlic Sauce"
+    },
+    {
+      "id": "chitir-more-22",
+      "category": "sauces",
+      "name": "سبايسي",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 500,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 22,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.256731);aspect-ratio:1013.290/806.290\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-22-0e6b61d7.webp\" alt=\"سبايسي\" style=\"position:absolute;max-width:none;width:98.688%;height:113.111%;left:0.014%;top:-5.439%;object-fit:fill\"></div></div>",
+      "nameEn": "Spicy Sauce"
+    },
+    {
+      "id": "chitir-more-21",
+      "category": "sauces",
+      "name": "جبن",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 1000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 21,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.287843);aspect-ratio:1011.150/785.150\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-21-c660ea52.webp\" alt=\"جبن\" style=\"position:absolute;max-width:none;width:98.897%;height:116.411%;left:0.304%;top:-8.651%;object-fit:fill\"></div></div>",
+      "nameEn": "Cheese Sauce"
+    },
+    {
+      "id": "chitir-more-19",
+      "category": "sauces",
+      "name": "باربيكيو",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 1000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 19,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.249975);aspect-ratio:1010.080/808.080\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-19-16afae14.webp\" alt=\"باربيكيو\" style=\"position:absolute;max-width:none;width:99.002%;height:113.355%;left:1.192%;top:-5.935%;object-fit:fill\"></div></div>",
+      "nameEn": "BBQ Sauce"
+    },
+    {
+      "id": "chitir-more-39",
+      "category": "extras",
+      "name": "إضافة قطعة كنتاكي",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 2500,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 39,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.849194);aspect-ratio:929.830/502.830\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-39-4bf33d70.webp\" alt=\"إضافة قطعة كنتاكي\" style=\"position:absolute;max-width:none;width:107.547%;height:124.296%;left:-3.612%;top:-11.253%;object-fit:fill\"></div></div>",
+      "nameEn": "Extra Fried Chicken Piece"
+    },
+    {
+      "id": "chitir-more-38",
+      "category": "extras",
+      "name": "إضافة قطعة ستربس",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 2000,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 38,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 3.150403);aspect-ratio:1007.940/319.940\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-38-6ea1608b.webp\" alt=\"إضافة قطعة ستربس\" style=\"position:absolute;max-width:none;width:99.212%;height:137.213%;left:-0.102%;top:-21.576%;object-fit:fill\"></div></div>",
+      "nameEn": "Extra Strip"
+    },
+    {
+      "id": "chitir-more-34",
+      "category": "extras",
+      "name": "إضافة صمون — 5 قطع",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 500,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 34,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.403792);aspect-ratio:949.090/676.090\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-34-904d9a1c.webp\" alt=\"إضافة صمون — 5 قطع\" style=\"position:absolute;max-width:none;width:105.364%;height:107.826%;left:-2.945%;top:-5.910%;object-fit:fill\"></div></div>",
+      "nameEn": "Extra Bread — 5 pieces"
+    },
+    {
+      "id": "chitir-more-45",
+      "category": "drinks",
+      "name": "مشروبات غازية",
+      "note": "",
+      "variants": [
+        {
+          "label": "قوطية",
+          "price": 750,
+          "labelEn": "Can"
+        },
+        {
+          "label": "مشين",
+          "price": 1000,
+          "labelEn": "Fountain"
+        }
+      ],
+      "source_n": 45,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:100.000%;max-width:calc(100cqh * 1.086358);aspect-ratio:930.900/856.900\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-45-fe281463.webp\" alt=\"مشروبات غازية\" style=\"position:absolute;max-width:none;width:107.423%;height:95.227%;left:-2.852%;top:1.220%;object-fit:fill\"></div></div>",
+      "nameEn": "Soft Drinks"
+    },
+    {
+      "id": "chitir-more-46",
+      "category": "drinks",
+      "name": "مياه معدنية",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 250,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 46,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:52.913%;max-width:calc(100cqh * 0.529128);aspect-ratio:516.910/976.910\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-46-d7c486ae.webp\" alt=\"مياه معدنية\" style=\"position:absolute;max-width:none;width:154.766%;height:102.364%;left:-30.768%;top:-1.540%;object-fit:fill\"></div></div>",
+      "nameEn": "Mineral Water"
+    },
+    {
+      "id": "chitir-more-44",
+      "category": "drinks",
+      "name": "عصير أطفال",
+      "note": "",
+      "variants": [
+        {
+          "label": "",
+          "price": 500,
+          "labelEn": ""
+        }
+      ],
+      "source_n": 44,
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo\"><div class=\"product-cutout\" style=\"width:59.947%;max-width:calc(100cqh * 0.599466);aspect-ratio:547.780/913.780\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/more-44-45da09ca.webp\" alt=\"عصير أطفال\" style=\"position:absolute;max-width:none;width:121.582%;height:109.436%;left:-17.728%;top:-4.608%;object-fit:fill\"></div></div>",
+      "nameEn": "Kids Juice"
+    },
+    {
+      "id": "fit-steak",
+      "category": "fit",
+      "name": "ستيك دجاج",
+      "nameEn": "Chicken Steak",
+      "note": "رز مبزول، صدر دجاج مشوي، لبن، خضار، بروكلي — متوفر حالياً للطلب من فرع البنوك المركزي فقط.",
+      "noteEn": "Rice, grilled chicken breast, yogurt, vegetables and broccoli. Currently available to order from Al-Bunook Central only.",
+      "variants": [
+        {
+          "label": "",
+          "labelEn": "",
+          "price": 7000
+        }
+      ],
+      "availableBranches": [
+        "bunook-1"
+      ],
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo fit-photo\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/fit-3.jpg\" alt=\"ستيك دجاج\"></div>"
+    },
+    {
+      "id": "fit-beef-meal",
+      "category": "fit",
+      "name": "وجبة دايت بيف",
+      "nameEn": "Diet Beef Meal",
+      "note": "رز مبزول، شرائح لحم عراقي، صلصة چتر بالفطر، خضار، بروكلي، بطاطا مهروسة — متوفر حالياً للطلب من فرع البنوك المركزي فقط.",
+      "noteEn": "Rice, Iraqi beef strips, Chitir mushroom sauce, vegetables, broccoli and mashed potatoes. Currently available to order from Al-Bunook Central only.",
+      "variants": [
+        {
+          "label": "",
+          "labelEn": "",
+          "price": 8000
+        }
+      ],
+      "availableBranches": [
+        "bunook-1"
+      ],
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo fit-photo\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/fit-4.jpg\" alt=\"وجبة دايت بيف\"></div>"
+    },
+    {
+      "id": "fit-chicken-meal",
+      "category": "fit",
+      "name": "وجبة دايت چكن",
+      "nameEn": "Diet Chicken Meal",
+      "note": "رز مبزول، شرائح دجاج، صلصة چتر بالخضار، بروكلي، بطاطا مهروسة — متوفر حالياً للطلب من فرع البنوك المركزي فقط.",
+      "noteEn": "Rice, chicken strips, Chitir vegetable sauce, broccoli and mashed potatoes. Currently available to order from Al-Bunook Central only.",
+      "variants": [
+        {
+          "label": "",
+          "labelEn": "",
+          "price": 7000
+        }
+      ],
+      "availableBranches": [
+        "bunook-1"
+      ],
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo fit-photo\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/fit-5.jpg\" alt=\"وجبة دايت چكن\"></div>"
+    },
+    {
+      "id": "fit-meat-fit",
+      "category": "fit",
+      "name": "وجبة ميت فت",
+      "nameEn": "Meat Fit Meal",
+      "note": "رز مبزول، لحم متبل مفروم، بروكلي، جزر، لبن — متوفر حالياً للطلب من فرع البنوك المركزي فقط.",
+      "noteEn": "Rice, seasoned minced beef, broccoli, carrots and yogurt. Currently available to order from Al-Bunook Central only.",
+      "variants": [
+        {
+          "label": "",
+          "labelEn": "",
+          "price": 8000
+        }
+      ],
+      "availableBranches": [
+        "bunook-1"
+      ],
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo fit-photo\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/fit-6.jpg\" alt=\"وجبة ميت فت\"></div>"
+    },
+    {
+      "id": "fit-beef-burger",
+      "category": "fit",
+      "name": "برگر لحم صحي",
+      "nameEn": "Healthy Beef Burger",
+      "note": "خبز دايت أسمر، برگر لحم 120 غرام، خس، طماطم، صلصة چتر الخاصة — متوفر حالياً للطلب من فرع البنوك المركزي فقط.",
+      "noteEn": "Brown diet bun, 120 g beef burger, lettuce, tomato and special Chitir sauce. Currently available to order from Al-Bunook Central only.",
+      "variants": [
+        {
+          "label": "",
+          "labelEn": "",
+          "price": 5000
+        }
+      ],
+      "availableBranches": [
+        "bunook-1"
+      ],
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo fit-photo\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/fit-0.jpg\" alt=\"برگر لحم صحي\"></div>"
+    },
+    {
+      "id": "fit-chicken-burger",
+      "category": "fit",
+      "name": "برگر دجاج صحي",
+      "nameEn": "Healthy Chicken Burger",
+      "note": "خبز دايت أسمر، برگر دجاج 130 غرام، خس، طماطم، صلصة چتر الخاصة — متوفر حالياً للطلب من فرع البنوك المركزي فقط.",
+      "noteEn": "Brown diet bun, 130 g chicken burger, lettuce, tomato and special Chitir sauce. Currently available to order from Al-Bunook Central only.",
+      "variants": [
+        {
+          "label": "",
+          "labelEn": "",
+          "price": 4500
+        }
+      ],
+      "availableBranches": [
+        "bunook-1"
+      ],
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo fit-photo\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/fit-1.jpg\" alt=\"برگر دجاج صحي\"></div>"
+    },
+    {
+      "id": "fit-fajita",
+      "category": "fit",
+      "name": "براون فاهيتا",
+      "nameEn": "Brown Fajita",
+      "note": "خبز دايت أسمر، قطع دجاج بالخضار والصلصة، خس، طماطم، طرشي — متوفر حالياً للطلب من فرع البنوك المركزي فقط.",
+      "noteEn": "Brown diet bread, chicken with vegetables and sauce, lettuce, tomato and pickles. Currently available to order from Al-Bunook Central only.",
+      "variants": [
+        {
+          "label": "",
+          "labelEn": "",
+          "price": 5000
+        }
+      ],
+      "availableBranches": [
+        "bunook-1"
+      ],
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo fit-photo\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/fit-2.jpg\" alt=\"براون فاهيتا\"></div>"
+    },
+    {
+      "id": "fit-toast",
+      "category": "fit",
+      "name": "توست برگر دجاج",
+      "nameEn": "Chicken Burger Toast",
+      "note": "توست أسمر محمص، برگر دجاج، خس، طماطم، صلصة چتر الخاصة — متوفر حالياً للطلب من فرع البنوك المركزي فقط.",
+      "noteEn": "Toasted brown bread, chicken burger, lettuce, tomato and special Chitir sauce. Currently available to order from Al-Bunook Central only.",
+      "variants": [
+        {
+          "label": "",
+          "labelEn": "",
+          "price": 4500
+        }
+      ],
+      "availableBranches": [
+        "bunook-1"
+      ],
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo fit-photo\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/fit-7.jpg\" alt=\"توست برگر دجاج\"></div>"
+    },
+    {
+      "id": "fit-apple",
+      "category": "fit",
+      "name": "عصير التفاح الأخضر",
+      "nameEn": "Green Apple Juice",
+      "note": "عصير التفاح الأخضر — متوفر حالياً للطلب من فرع البنوك المركزي فقط.",
+      "noteEn": "Green apple juice. Currently available to order from Al-Bunook Central only.",
+      "variants": [
+        {
+          "label": "",
+          "labelEn": "",
+          "price": 3000
+        }
+      ],
+      "availableBranches": [
+        "bunook-1"
+      ],
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo fit-juice fit-apple\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/fit-8.jpg\" alt=\"عصير التفاح الأخضر\"></div>"
+    },
+    {
+      "id": "fit-orange",
+      "category": "fit",
+      "name": "عصير برتقال فرش",
+      "nameEn": "Fresh Orange Juice",
+      "note": "عصير برتقال فرش — متوفر حالياً للطلب من فرع البنوك المركزي فقط.",
+      "noteEn": "Fresh orange juice. Currently available to order from Al-Bunook Central only.",
+      "variants": [
+        {
+          "label": "",
+          "labelEn": "",
+          "price": 3000
+        }
+      ],
+      "availableBranches": [
+        "bunook-1"
+      ],
+      "pending_price": false,
+      "photoHtml": "<div class=\"photo fit-juice fit-orange\"><img loading=\"lazy\" decoding=\"async\" src=\"assets/fit-8.jpg\" alt=\"عصير برتقال فرش\"></div>"
+    }
+  ],
+  "categories": [
+    {
+      "id": "rizo",
+      "name": "الريزو"
+    },
+    {
+      "id": "crispy",
+      "name": "المقرمشات"
+    },
+    {
+      "id": "pizza",
+      "name": "البيتزا"
+    },
+    {
+      "id": "burgers",
+      "name": "البرغر"
+    },
+    {
+      "id": "wraps",
+      "name": "الصاج"
+    },
+    {
+      "id": "sandwiches",
+      "name": "السندويشات"
+    },
+    {
+      "id": "specials",
+      "name": "أطباق چتر"
+    },
+    {
+      "id": "pasta",
+      "name": "الباستا"
+    },
+    {
+      "id": "fries",
+      "name": "الفرايز"
+    },
+    {
+      "id": "kids",
+      "name": "وجبات الأطفال"
+    },
+    {
+      "id": "appetizers",
+      "name": "المقبلات"
+    },
+    {
+      "id": "sauces",
+      "name": "الصوصات"
+    },
+    {
+      "id": "extras",
+      "name": "الإضافات"
+    },
+    {
+      "id": "drinks",
+      "name": "المشروبات"
+    },
+    {
+      "id": "fit",
+      "name": "چتر فت | الدايت"
+    }
+  ]
+}
