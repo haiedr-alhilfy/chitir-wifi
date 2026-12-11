@@ -212,7 +212,7 @@
 
   var loader=document.getElementById('loader'), welcome=document.getElementById('welcome'), msg=document.getElementById('msg');
   var busy=false, authed=false, opened=false, MIN_SPIN=1800;
-  var SITE='https://ctr-chicken.net/', mv=document.getElementById('mv'), fr=document.getElementById('mf');
+  var SITE='site/', mv=document.getElementById('mv'), fr=document.getElementById('mf');
   var KEY='ctrDoneKarrada', HELLO='مرحباً بك في عائلة جتر جكن<small>فرع الكرادة</small>';
 
   function qs(key){ var m=window.location.search.match(new RegExp('[?&]'+key+'=([^&]*)','i')); if(!m) return ''; try{ return decodeURIComponent(m[1]); }catch(e){ return m[1]; } }
