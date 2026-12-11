@@ -233,24 +233,49 @@
     setTimeout(function(){ msg.style.display='none'; },3000);
     busy=false;
   }
-  /* GDMS 1.1.41: the page is hosted outside GDMS (Custom Login Page + Skip Login Page) and logs the guest in
-     by submitting the splash page's custom-field form to its Form Authentication Link (served by the AP). */
+  /* GDMS 1.1.41: page hosted outside GDMS (Custom Login Page + Skip Login Page).
+     v5: the guest never sees a GDMS page. Login requests are sent inside a hidden iframe to the AP
+     (cwp.gwnportal.cloud is answered by the AP itself), then we test the internet with an image that
+     is NOT in the portal pre-auth list; when it loads, the guest is online. */
   var AUTH='https://cwp.gwnportal.cloud:8443/portal_54a151901015463ab6c7899301fda99f.html?customize=1';
   var IN=window.location.search.replace(/^\?/,'');
+  var TRIES=[
+    {u:'https://cwp.gwnportal.cloud:8443/GsUserAuth.cgi', f:{GsUserAuthMethod:'0'}},
+    {u:'http://cwp.gwnportal.cloud:8080/GsUserAuth.cgi',  f:{GsUserAuthMethod:'0'}},
+    {u:AUTH+(IN?'&'+IN:''), f:{first_name:'Guest',firstName:'Guest','First Name':'Guest'}, pass:true}
+  ];
+  var sink=document.createElement('iframe'); sink.name='authsink';
+  sink.setAttribute('aria-hidden','true'); sink.style.cssText='position:absolute;width:1px;height:1px;left:-9999px;top:-9999px;border:0;opacity:0';
+  document.body.appendChild(sink);
+  function post(t){
+    var f=document.createElement('form'); f.method='post'; f.action=t.u; f.target='authsink'; f.style.display='none';
+    function add(n,v){ var i=document.createElement('input'); i.type='hidden'; i.name=n; i.value=v; f.appendChild(i); }
+    if(t.pass) IN.split('&').forEach(function(kv){ if(!kv) return; var p=kv.split('='); try{ add(decodeURIComponent(p[0]), decodeURIComponent((p[1]||'').replace(/\+/g,' '))); }catch(e){} });
+    for(var k in t.f) add(k,t.f[k]);
+    document.body.appendChild(f); f.submit(); setTimeout(function(){ try{ f.remove(); }catch(e){} },500);
+  }
+  function online(cb){
+    var im=new Image(), fin=false;
+    var to=setTimeout(function(){ if(!fin){ fin=true; cb(false); } },2500);
+    im.onload=function(){ if(!fin){ fin=true; clearTimeout(to); cb(true); } };
+    im.onerror=function(){ if(!fin){ fin=true; clearTimeout(to); cb(false); } };
+    im.src='https://ssl.gstatic.com/images/branding/product/1x/googleg_32dp.png?t='+Date.now();
+  }
+  function attempt(i){
+    if(i>=TRIES.length){ fail('تعذر الاتصال، حاول مرة أخرى'); return; }
+    post(TRIES[i]);
+    var n=0;
+    (function check(){
+      online(function(ok){
+        if(ok){ done(); return; }
+        if(++n<3) setTimeout(check,700); else attempt(i+1);
+      });
+    })();
+  }
   function connect(){
     if(busy||authed) return; busy=true;
-    loader.className='loader on'; welcome.innerHTML='';
-    try{ localStorage.setItem(KEY,String(Date.now())); }catch(e){}
-    setTimeout(function(){
-      var f=document.createElement('form'); f.method='post';
-      f.action=AUTH + (IN ? '&'+IN : '');
-      function add(n,v){ var i=document.createElement('input'); i.type='hidden'; i.name=n; i.value=v; f.appendChild(i); }
-      /* everything GDMS passed to this page goes back unchanged */
-      IN.split('&').forEach(function(kv){ if(!kv) return; var p=kv.split('='); try{ add(decodeURIComponent(p[0]), decodeURIComponent((p[1]||'').replace(/\+/g,' '))); }catch(e){} });
-      /* the custom field configured in GDMS (First Name, optional) */
-      add('first_name','Guest'); add('firstName','Guest'); add('First Name','Guest');
-      document.body.appendChild(f); f.submit();
-    }, MIN_SPIN);
+    loader.className='loader on'; welcome.innerHTML=''; msg.style.display='none';
+    setTimeout(function(){ attempt(0); }, MIN_SPIN);
   }
   /* diagnostics for the first live test: ?debug=1 shows what GDMS sent */
   if(/[?&]debug=1/.test(window.location.search)){ msg.style.display='block'; msg.style.color='#fff'; msg.style.direction='ltr'; msg.style.fontSize='12px'; msg.textContent='IN: '+(IN||'(none)')+'  |  AUTH: '+AUTH; }
